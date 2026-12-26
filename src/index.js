@@ -11,7 +11,7 @@
  * written to this registry, exposed through the API, or rendered on the site.
  */
 
-import { handleMeta } from "../shared/_meta.js";
+import { handleMeta } from "./kit/meta.js";
 import { META } from "./meta.js";
 import { notify } from "./notify.js";
 import { buildRegistry, readRegistry, writeRegistry } from "./registry.js";
